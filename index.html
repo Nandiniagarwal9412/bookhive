@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   
+
+    <title>BookHive - India's Favorite Online Bookstore</title>
+
+    <meta
+        name="description"
+        content="Buy books online at BookHive. Discover Indian authors, bestsellers, fiction, self-help, business and more."
+    >
+
+    <meta
+        name="keywords"
+        content="books, online bookstore, Indian authors, buy books online, BookHive"
+    >
+
+  
+
+    <meta
+        property="og:title"
+        content="BookHive - Online Bookstore"
+    >
+
+    <meta
+        property="og:description"
+        content="Discover your next great read at BookHive."
+    >
+
+    <meta
+        property="og:image"
+        content="images/og-banner.jpg"
+    >
+
+   
+
+    <link
+        rel="icon"
+        href="images/favicon.ico"
+    >
+
+ 
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/home.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/responsive.css"
+    >
+
+</head>
+
+
+<body>
+
+  
+
+    <header>
+
+        <div class="header-content">
+
+            <h1>
+                📚 BookHive
+            </h1>
+
+            <nav>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="books.html">
+                    Books
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a
+                    href="cart.html"
+                    id="cart-link"
+                >
+                    🛒 Cart
+                    (<span id="cart-count">0</span>)
+                </a>
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+
+    <main>
+
+  
+
+        <section class="hero">
+
+            <h2 id="hero-title">
+                Welcome to BookHive
+            </h2>
+
+            <p id="hero-subtitle">
+                India's favorite place to discover great books
+            </p>
+
+            <a
+                href="books.html"
+                class="btn"
+            >
+                Browse Books
+            </a>
+
+        </section>
+
+        <section class="featured">
+
+            <h2>
+                Featured Books
+            </h2>
+
+            <div class="book-grid">
+
+                <article
+                    class="book-card"
+                    data-id="1"
+                >
+
+                    <img
+                        src="images/books/wings-of-fire.jpg"
+                        alt="Wings of Fire by A.P.J. Abdul Kalam"
+                        loading="lazy"
+                    >
+
+                    <h3>
+                        Wings of Fire
+                    </h3>
+
+                    <p class="author">
+                        A.P.J. Abdul Kalam
+                    </p>
+
+                    <p class="rating">
+                        ⭐ 4.8
+                    </p>
+
+                    <p class="price">
+                        ₹299
+                        <small>
+                            <s>₹499</s>
+                        </small>
+                    </p>
+
+                    <button
+                        class="add-to-cart"
+                        data-id="1"
+                    >
+                        Add to Cart
+                    </button>
+
+                </article>
+
+
+                <article
+                    class="book-card"
+                    data-id="2"
+                >
+
+                    <img
+                        src="images/books/the-alchemist.jpg"
+                        alt="The Alchemist by Paulo Coelho"
+                        loading="lazy"
+                    >
+
+                    <h3>
+                        The Alchemist
+                    </h3>
+
+                    <p class="author">
+                        Paulo Coelho
+                    </p>
+
+                    <p class="rating">
+                        ⭐ 4.7
+                    </p>
+
+                    <p class="price">
+                        ₹349
+                        <small>
+                            <s>₹499</s>
+                        </small>
+                    </p>
+
+                    <button
+                        class="add-to-cart"
+                        data-id="2"
+                    >
+                        Add to Cart
+                    </button>
+
+                </article>
+
+
+                <article
+                    class="book-card"
+                    data-id="3"
+                >
+
+                    <img
+                        src="images/books/atomic-habits.jpg"
+                        alt="Atomic Habits by James Clear"
+                        loading="lazy"
+                    >
+
+                    <h3>
+                        Atomic Habits
+                    </h3>
+
+                    <p class="author">
+                        James Clear
+                    </p>
+
+                    <p class="rating">
+                        ⭐ 4.9
+                    </p>
+
+                    <p class="price">
+                        ₹499
+                        <small>
+                            <s>₹799</s>
+                        </small>
+                    </p>
+
+                    <button
+                        class="add-to-cart"
+                        data-id="3"
+                    >
+                        Add to Cart
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="categories">
+
+            <h2>
+                Browse by Category
+            </h2>
+
+            <div class="category-list-container">
+
+                <a
+                    href="books.html?category=fiction"
+                    class="category"
+                >
+
+                    <h3>
+                        📕 Fiction
+                    </h3>
+
+                    <p>
+                        Novels, short stories and fantasy
+                    </p>
+
+                </a>
+
+
+                <a
+                    href="books.html?category=biography"
+                    class="category"
+                >
+
+                    <h3>
+                        📘 Biography
+                    </h3>
+
+                    <p>
+                        Inspiring stories of remarkable people
+                    </p>
+
+                </a>
+
+
+                <a
+                    href="books.html?category=self-help"
+                    class="category"
+                >
+
+                    <h3>
+                        📗 Self-Help
+                    </h3>
+
+                    <p>
+                        Books to improve your life and habits
+                    </p>
+
+                </a>
+
+
+                <a
+                    href="books.html?category=business"
+                    class="category"
+                >
+
+                    <h3>
+                        📙 Business
+                    </h3>
+
+                    <p>
+                        Finance, entrepreneurship and success
+                    </p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-content">
+
+
+
+            <div class="footer-column">
+
+                <h4>
+                    📚 BookHive
+                </h4>
+
+                <p>
+                    India's favorite online bookstore.
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Quick Links
+                </h4>
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="books.html">
+                            Books
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Categories
+                </h4>
+
+                <ul>
+
+                    <li>
+                        <a href="books.html?category=fiction">
+                            Fiction
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="books.html?category=self-help">
+                            Self-Help
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="books.html?category=biography">
+                            Biography
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="books.html?category=business">
+                            Business
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Follow Us
+                </h4>
+
+                <ul>
+
+                    <li>
+                        <a href="#">
+                            📘 Facebook
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            📷 Instagram
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            🐦 Twitter
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            💼 LinkedIn
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 BookHive. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/books.js"></script>
+    <script src="js/cart.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

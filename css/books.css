@@ -1,0 +1,286 @@
+
+.page-header {
+    background: linear-gradient(
+        135deg,
+        #5B3A29 0%,
+        #8B5E3C 100%
+    );
+
+    color: var(--white);
+
+    text-align: center;
+
+    padding: var(--space-xl) var(--space-md);
+}
+
+.page-header h2 {
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: 2.5rem;
+
+    margin-bottom: var(--space-sm);
+}
+
+.page-header p {
+    font-size: 1.1rem;
+
+    opacity: 0.9;
+}
+
+
+
+.filters {
+    background-color: var(--white);
+
+    padding: var(--space-md);
+
+    box-shadow: var(--shadow-sm);
+
+    margin-bottom: var(--space-lg);
+}
+
+
+
+.search-box {
+    display: flex;
+
+    gap: var(--space-sm);
+
+    max-width: 600px;
+
+    margin: 0 auto var(--space-md);
+}
+
+.search-box input {
+    flex: 1;
+
+    padding: var(--space-sm);
+
+    border: 2px solid #ddd;
+
+    border-radius: var(--border-radius);
+
+    font-size: 1rem;
+
+    color: var(--text-dark);
+
+    background-color: var(--white);
+}
+
+.search-box input:focus {
+    outline: none;
+
+    border-color: var(--primary);
+
+    box-shadow: 0 0 0 2px rgba(91, 58, 41, 0.1);
+}
+
+
+
+.search-box button {
+    background-color: var(--primary);
+
+    color: var(--white);
+
+    border: none;
+
+    padding: var(--space-sm) var(--space-lg);
+
+    border-radius: var(--border-radius);
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease;
+}
+
+.search-box button:hover {
+    background-color: var(--primary-light);
+
+    transform: translateY(-1px);
+}
+
+
+
+.filter-controls {
+    display: flex;
+
+    gap: var(--space-md);
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+}
+
+.filter-controls label {
+    font-weight: 600;
+
+    color: var(--text-dark);
+}
+
+.filter-controls select {
+    padding: var(--space-sm);
+
+    border: 1px solid #ddd;
+
+    border-radius: var(--border-radius);
+
+    background-color: var(--white);
+
+    color: var(--text-dark);
+
+    cursor: pointer;
+
+    min-width: 160px;
+}
+
+.filter-controls select:focus {
+    outline: none;
+
+    border-color: var(--primary);
+}
+
+
+
+
+.categories-quick {
+    max-width: var(--max-width);
+
+    margin: 0 auto;
+
+    padding: 0 var(--space-md) var(--space-lg);
+}
+
+.categories-quick h3 {
+    text-align: center;
+
+    color: var(--primary);
+
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: 1.5rem;
+
+    margin-bottom: var(--space-sm);
+}
+
+
+
+
+.category-list {
+    list-style: none;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: var(--space-sm);
+}
+
+.category-list li a {
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: var(--primary);
+
+    background-color: var(--light-gray);
+
+    padding: var(--space-xs) var(--space-sm);
+
+    border-radius: 20px;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.2s ease;
+}
+
+.category-list li a:hover {
+    background-color: var(--accent);
+
+    color: var(--primary);
+
+    transform: translateY(-2px);
+}
+
+
+
+.books-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: var(--space-lg);
+
+    padding: var(--space-md);
+
+    max-width: var(--max-width);
+
+    margin: 0 auto;
+}
+
+
+
+
+.books-grid .book-card {
+    width: 100%;
+
+    max-width: none;
+}
+
+
+
+
+#result-count {
+    padding: var(--space-sm) var(--space-md);
+
+    font-size: 0.95rem;
+
+    color: var(--text-muted);
+}
+
+
+
+.no-results {
+    grid-column: 1 / -1;
+
+    text-align: center;
+
+    padding: var(--space-xl);
+
+    color: var(--text-muted);
+}
+
+.no-results h3 {
+    color: var(--primary);
+
+    margin-bottom: var(--space-sm);
+}
+
+
+
+.books-grid .book-card button:disabled {
+    background-color: #999;
+
+    color: var(--white);
+
+    cursor: not-allowed;
+
+    opacity: 0.7;
+}
+
+.books-grid .book-card button:disabled:hover {
+    background-color: #999;
+
+    transform: none;
+}

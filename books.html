@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>All Books - BookHive</title>
+
+    <meta
+        name="description"
+        content="Browse and discover books at BookHive. Search, filter and sort our collection of books."
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/books.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+
+<body>
+
+
+    <header>
+
+        <div class="header-content">
+
+            <h1>
+                📚 BookHive
+            </h1>
+
+            <nav>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="books.html">
+                    Books
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a
+                    href="cart.html"
+                    id="cart-link"
+                >
+                    🛒 Cart
+                    (<span id="cart-count">0</span>)
+                </a>
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <main>
+
+      
+
+        <section class="page-header">
+
+            <h2>
+                All Books
+            </h2>
+
+            <p>
+                Browse our complete collection of books
+            </p>
+
+        </section>
+
+
+    
+
+        <section class="filters">
+
+      
+
+            <div class="search-box">
+
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="Search books or authors..."
+                    aria-label="Search books"
+                >
+
+                <button
+                    type="button"
+                    id="search-button"
+                >
+                    Search
+                </button>
+
+            </div>
+
+
+         
+
+            <div class="filter-controls">
+
+                <label for="category-filter">
+                    Category:
+                </label>
+
+                <select id="category-filter">
+
+                    <option value="all">
+                        All Categories
+                    </option>
+
+                    <option value="fiction">
+                        Fiction
+                    </option>
+
+                    <option value="biography">
+                        Biography
+                    </option>
+
+                    <option value="self-help">
+                        Self-Help
+                    </option>
+
+                    <option value="history">
+                        History
+                    </option>
+
+                    <option value="business">
+                        Business
+                    </option>
+
+                </select>
+
+
+                <label for="sort">
+                    Sort by:
+                </label>
+
+                <select id="sort">
+
+                    <option value="default">
+                        Default
+                    </option>
+
+                    <option value="price-low">
+                        Price: Low to High
+                    </option>
+
+                    <option value="price-high">
+                        Price: High to Low
+                    </option>
+
+                    <option value="rating">
+                        Rating
+                    </option>
+
+                    <option value="title">
+                        Title A-Z
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+   
+
+        <p
+            id="result-count"
+            class="result-count"
+        >
+            Showing all books
+        </p>
+
+
+   
+
+        <section
+            class="books-grid"
+            id="books-container"
+        >
+           
+        </section>
+
+    </main>
+
+
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 BookHive. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    
+    <script src="js/books.js"></script>
+
+    <script src="js/cart.js"></script>
+
+   
+    <script src="js/main.js"></script>
+
+  
+    <script src="js/search.js"></script>
+
+</body>
+
+</html>
